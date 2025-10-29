@@ -1,5 +1,7 @@
 Welcome to the first_repo wiki!
 
+<a href="url">link text</a>
+
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:dt="uuid:C2F41010-65B3-11d1-A29F-00AA00C14882"
 xmlns="http://www.w3.org/TR/REC-html40">
